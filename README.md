@@ -116,7 +116,7 @@
   </tr>
 </table>
 
-## 🚀 About Me  
+##  About Me  
 I'm a passionate developer from Sri Lanka who loves turning ideas into reality through code.  
 From full-stack web development to machine learning and computer vision, I’m always exploring new tech and building creative projects.  
 
@@ -135,7 +135,7 @@ From full-stack web development to machine learning and computer vision, I’m a
 
 ---
  
-## 📌 Featured Projects  
+##  Featured Projects  
 
 - **[100 Days of Python](https://github.com/2tzz/100Days_Python_Udemy)**  
   Personal coding challenge with 100+ Python mini-projects covering automation, web apps, games, and data analysis.
@@ -149,12 +149,12 @@ From full-stack web development to machine learning and computer vision, I’m a
 - **[Automation Scripts](https://github.com/2tzz/Automation-Scripts)**  
   Collection of Python scripts to automate everyday tasks like file organization, web scraping, and data cleaning.
   
-## 🌱 Currently Learning  
+##  Currently Learning  
 - Machine Learning (TensorFlow, PyTorch)  
 - Computer Vision (OpenCV, YOLO)  
 
 
-## 🎯 2025 Goals  
+##  2025 Goals  
 - Contribute to **open-source AI projects**  
 - Build 5+ computer vision–powered apps  
 - Expand my **full-stack + AI** portfolio  
