@@ -4,7 +4,7 @@
 
 ![](icons/tootee3.gif)
 
-<h3 align="center">A passionate Fullstack developer from Sri lanka</h3>
+<h3 align="center">Full-Stack Developer | AI & ML Enthusiast | Lifelong Learner</h3>
 
 <h2 align="left" id="macropower-tech">Favorite Tech </h2>
 
@@ -116,35 +116,48 @@
   </tr>
 </table>
 
-<p align="left">
-  # Hi there, I'm Thiyura! 👋
+## 🚀 About Me  
+I'm a passionate developer from Sri Lanka who loves turning ideas into reality through code.  
+From full-stack web development to machine learning and computer vision, I’m always exploring new tech and building creative projects.  
 
-Welcome to my GitHub profile! I'm a passionate Python developer who loves building creative and efficient solutions. Whether it's automating tasks, developing games, or working on web applications, I enjoy turning ideas into reality with code.
+## 🛠 Tech Stack  
+**Languages**  
+`Python` • `JavaScript` • `C#` • `HTML` • `CSS`  
 
-## 🛠️ Skills & Tools
-- **Languages:** Python, JavaScript, HTML/CSS
-- **Frameworks:** Flask, Django, React
-- **Tools:** Git, Docker, VS Code, Jupyter Notebook
-- **Databases:** MySQL, PostgreSQL, MongoDB
-- **Other:** REST APIs, Web Scraping, Data Analysis
+**Frameworks & Libraries**  
+ `Django` • `Flask` • `Mern Stack` • `NumPy`   • `Tenser Flow` • `Pytorch` 
+
+**Databases**  
+`MySQL` • `PostgreSQL` • `MongoDB`  • `MS SQL` 
+
+**Tools**  
+`Git` • `Docker` • `VS Code` • `Blender` • `Unreal Engine` • `Adobe Illustrator`  
+
+---
  
-## 🚀 Projects
-Here are some of the projects I’ve worked on:
-- **[100Days of Python](https://github.com/2tzz/100Days_Python_Udemy):** A personal challenge to code in Python for 100 days, featuring small projects.
-- **[Fitness Cartel Frontend](https://github.com/2tzz/fitness-cartel-frontend):[Fitness Cartel Backend](https://github.com/2tzz/fitness-cartel-backend):** A full-stack fitness application built with the MERN stack.
-- **[Automation Scripts](https://github.com/2tzz/Automation-Scripts):** A collection of Python scripts to automate everyday tasks.
-- **[DiscordBot](https://github.com/2tzz/DiscordMusicBot):** A Discord music bot built with Python and discord.py. It supports features like playing songs from YouTube, queue management, and playback controls (play, pause, skip, stop). The bot uses yt-dlp for audio extraction and FFmpeg for streaming.
+## 📌 Featured Projects  
 
-## 🌱 What I’m Learning
-I’m currently exploring:
-- **Machine Learning** with TensorFlow and PyTorch
-- **Cloud Computing** (AWS, Google Cloud)
-- **Advanced Python Concepts** (Decorators, Generators, etc.)
+- **[100 Days of Python](https://github.com/2tzz/100Days_Python_Udemy)**  
+  Personal coding challenge with 100+ Python mini-projects covering automation, web apps, games, and data analysis.
 
-## 🎯 Goals for 2025
-- Contribute to open-source projects.
-- Build a portfolio of 10+ projects.
-- Learn and implement advanced Python concepts.
+- **[Datathon 2025 AI/ML Project](#)** *(in-progress)*  
+  Developed machine learning models for real-world urban issue detection — focused on image classification and data preprocessing.
+
+- **[Fitness Cartel (MERN)](https://github.com/2tzz/fitness-cartel-frontend)**  
+  Full-stack fitness platform with workout tracking, diet plans, and authentication.
+
+- **[Automation Scripts](https://github.com/2tzz/Automation-Scripts)**  
+  Collection of Python scripts to automate everyday tasks like file organization, web scraping, and data cleaning.
+  
+## 🌱 Currently Learning  
+- Machine Learning (TensorFlow, PyTorch)  
+- Computer Vision (OpenCV, YOLO)  
+
+
+## 🎯 2025 Goals  
+- Contribute to **open-source AI projects**  
+- Build 5+ computer vision–powered apps  
+- Expand my **full-stack + AI** portfolio  
 
 
 </p>
