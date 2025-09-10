@@ -140,7 +140,7 @@ From full-stack web development to machine learning and computer vision, I’m a
 - **[100 Days of Python](https://github.com/2tzz/100Days_Python_Udemy)**  
   Personal coding challenge with 100+ Python mini-projects covering automation, web apps, games, and data analysis.
 
-- **[Datathon 2025 AI/ML Project](#)** *(in-progress)*  
+- **[Datathon 2025 AI/ML Project](#)**   
   Developed machine learning models for real-world urban issue detection — focused on image classification and data preprocessing.
 
 - **[Fitness Cartel (MERN)](https://github.com/2tzz/fitness-cartel-frontend)**  
