@@ -164,7 +164,7 @@ From full-stack web development to machine learning and computer vision, I’m a
 
 <td align="center" width="200">
       <a href="#macropower-tech" >
-        <img src="https://img.shields.io/github/last-commit/2tzz/100Days_Python_Udemy" width="290" height="200" alt="Grafana" />
+        <img src="https://img.shields.io/github/last-commit/2tzz/100Days_Python_Udemy" width="290" height="50" alt="Grafana" />
       </a>
     </td>
 
