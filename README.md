@@ -154,7 +154,7 @@ From full-stack web development to machine learning and computer vision, I’m a
 - Computer Vision (OpenCV, YOLO)  
 
 
-##  2025 Goals  
+##  2026 Goals  
 - Contribute to **open-source AI projects**  
 - Build 5+ computer vision–powered apps  
 - Expand my **full-stack + AI** portfolio  
