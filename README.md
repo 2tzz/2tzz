@@ -4,7 +4,7 @@
 
 ![](icons/tootee3.gif)
 
-<h3 align="center">Full-Stack Developer | AI & ML Enthusiast | Lifelong Learner</h3>
+<h3 align="center"> AI & ML Enthusiast | Lifelong Learner</h3>
 
 <h2 align="left" id="macropower-tech">Favorite Tech </h2>
 
