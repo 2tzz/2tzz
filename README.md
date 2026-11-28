@@ -14,15 +14,15 @@
   <tr>
     <td align="center" width="96">
       <a href="#macropower-tech">
-        <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" height="48" alt="Golang" />
-      </a>
-      <br>JavaScript
-    </td>
-    <td align="center" width="96">
-      <a href="#macropower-tech">
         <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="48" height="48" alt="Python" />
       </a>
       <br>Python
+    </td>
+    <td align="center" width="96">
+      <a href="#macropower-tech">
+        <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" height="48" alt="Golang" />
+      </a>
+      <br>JavaScript
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech">
@@ -122,13 +122,13 @@ From full-stack web development to machine learning and computer vision, I’m a
 
 ## 🛠 Tech Stack  
 **Languages**  
-`Python` • `JavaScript` • `C#` • `HTML` • `CSS`  
+`Python` • `C#` • `C++` •  
 
 **Frameworks & Libraries**  
- `Django` • `Flask` • `Mern Stack` • `NumPy`   • `Tenser Flow` • `Pytorch` 
+ `Django` • `Flask` • `OpenCV` • `NumPy` • `Tenser Flow` • `Pytorch` 
 
 **Databases**  
-`MySQL` • `PostgreSQL` • `MongoDB`  • `MS SQL` 
+`MySQL` • `PostgreSQL` • `MongoDB`   
 
 **Tools**  
 `Git` • `Docker` • `VS Code` • `Blender` • `Unreal Engine` • `Adobe Illustrator`  
@@ -142,9 +142,6 @@ From full-stack web development to machine learning and computer vision, I’m a
 
 - **[Datathon 2025 AI/ML Project](#)**   
   Developed machine learning models for real-world urban issue detection — focused on image classification and data preprocessing.
-
-- **[Fitness Cartel (MERN)](https://github.com/2tzz/fitness-cartel-frontend)**  
-  Full-stack fitness platform with workout tracking, diet plans, and authentication.
 
 - **[Automation Scripts](https://github.com/2tzz/Automation-Scripts)**  
   Collection of Python scripts to automate everyday tasks like file organization, web scraping, and data cleaning.
