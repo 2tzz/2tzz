@@ -20,9 +20,9 @@
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech">
-        <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" height="48" alt="Golang" />
+        <img src="./assets/icons/pytorch.svg" height="40" alt="PyTorch" />
       </a>
-      <br>JavaScript
+      <br>PyTorch
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech">
