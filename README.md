@@ -162,13 +162,8 @@ From full-stack web development to machine learning and computer vision, I’m a
 
 </p>
 
-<!-- <td align="center" width="200">
-      <a href="#macropower-tech" >
-        <img src="https://img.shields.io/github/last-commit/2tzz/100Days_Python_Udemy" width="300" height="50" alt="Grafana" />
-      </a>
-    </td> -->
-<img src="https://img.shields.io/github/last-commit/2tzz/100Days_Python_Udemy" width="100" height="20" alt="Grafana" />
 
+![Profile Views](https://img.shields.io/github/last-commit/2tzz/100Days_Python_Udemy)
 ![Profile Views](https://komarev.com/ghpvc/?username=2tzz&label=Profile%20Views&color=blue&style=for-the-badge)
 ![GitHub Followers](https://img.shields.io/github/followers/2tzz?style=for-the-badge)
 
