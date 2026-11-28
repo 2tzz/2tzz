@@ -20,7 +20,7 @@
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech">
-        <img src=".icons" height="40" alt="PyTorch" />
+        <img src="icons/pytorch.svg" height="40" alt="PyTorch" />
       </a>
       <br>PyTorch
     </td>
