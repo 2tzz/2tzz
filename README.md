@@ -28,7 +28,7 @@
       <a href="#macropower-tech">
         <img height="50" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/tensorflow/tensorflow.png">
       </a>
-      <br>React
+      <br>Tensorflow
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech">
