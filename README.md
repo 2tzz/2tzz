@@ -91,7 +91,7 @@
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech" >
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="48" height="48" alt="C" />
+        <img src="https://githubusercontent.com" alt="OpenCV" width="60" />
       </a>
       <br>MySql
     </td>
