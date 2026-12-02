@@ -78,15 +78,15 @@
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech">
-        <img src= "https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/numpy.png" width="48" height="48" alt="React" />
-      </a>
-      <br>NumPy
-    </td>
-    <td align="center" width="96">
-      <a href="#macropower-tech">
         <img src= "https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/398b19b1-9aae-4c1f-8bc0-d172a2c08d68" width="45" height="48" alt="SQL"/>
       </a>
       <br>MongoDB
+    </td>
+    <td align="center" width="96">
+      <a href="#macropower-tech">
+        <img src= "https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/numpy.png" width="48" height="48" alt="React" />
+      </a>
+      <br>NumPy
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech" >
