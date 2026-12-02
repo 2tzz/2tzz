@@ -43,7 +43,7 @@
     </td>
     <td align="center" width="96"> 
       <a href="#macropower-tech" >
-        <img src="icons/OpenCV_logo_no_text.png " width="48" height="48" alt="UnityEngine" />
+        <img src="icons/Unity.png " width="48" height="48" alt="UnityEngine" />
       </a>
       <br>Unity
     </td>
