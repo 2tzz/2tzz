@@ -90,13 +90,13 @@
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech" >
-        <img src="https://githubusercontent.com" alt="OpenCV" width="60" />
+        <img src="icons/sklearn.svg " alt="Scikit Learn" width="60" />
       </a>
-      <br>MySql
+      <br>SkLearn
     </td>
     <td align="center" width="96"> 
       <a href="#macropower-tech" >
-        <img src="icons/Blender-Dark.svg " width="48" height="48" alt="C ++" />
+        <img src="icons/Blender-Dark.svg " width="48" height="48" alt="Blender" />
       </a>
       <br>Blender
     </td>
