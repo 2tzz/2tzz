@@ -31,9 +31,9 @@
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech">
-        <img src="icons/OpenCV_logo_white.png " width="48" height="48" alt="OpenCV" />
+        <img src="icons/OpenCV_no_text.png " width="48" height="48" alt="OpenCV" />
       </a>
-      <!-- <br>OpenCV -->
+      <br>OpenCV
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech" >
