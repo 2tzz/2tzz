@@ -43,9 +43,9 @@
     </td>
     <td align="center" width="96"> 
       <a href="#macropower-tech" >
-        <img src="https://user-images.githubusercontent.com/74038190/212280823-79088828-a258-4a4d-8d6c-96315d5a07af.gif" width="48" height="48" alt="Express" />
+        <img src="icons/OpenCV_logo_no_text.png " width="48" height="48" alt="UnityEngine" />
       </a>
-      <br>Angular
+      <br>Unity
     </td>
     <td align="center"  width="96">
       <a href="#macropower-tech">
