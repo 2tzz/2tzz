@@ -1,5 +1,4 @@
 
-
 <h1 align="center">Hi <img src="https://github.com/ABSphreak/ABSphreak/blob/master/gifs/Hi.gif" width="30">, Welcome to my github ! </h1>
 
 ![](icons/tootee3.gif)
@@ -32,9 +31,9 @@
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech">
-        <img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif"  width="45" height="48" alt="Express"/>
+        <img src="icons/OpenCV_logo_white.png " width="48" height="48" alt="OpenCV" />
       </a>
-      <br>Node
+      <br>OpenCV
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech" >
