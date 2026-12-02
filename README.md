@@ -90,7 +90,7 @@
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech" >
-        <img src="icons/sklearn.png " alt="Scikit Learn" width="60" />
+        <img src="icons/sklearn.png " alt="Scikit Learn" width="45" height="48" />
       </a>
       <br>SkLearn
     </td>
