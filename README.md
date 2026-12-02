@@ -49,9 +49,9 @@
     </td>
     <td align="center"  width="96">
       <a href="#macropower-tech">
-        <img src= "https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/29fd6286-4e7b-4d6c-818f-c4765d5e39a9" width="48" height="48" alt="Debian" />
+        <img src="icons/docker.gif " width="48" height="48" alt="Docker" />
       </a>
-      <br>HTML
+      <br>Docker
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech" >
